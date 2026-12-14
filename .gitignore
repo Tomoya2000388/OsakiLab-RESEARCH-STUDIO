@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+*.mov
+*.mp4
+*.MOV
+*.MP4
+bee_project*.json
+bee_positions*.csv
+bee_experiment_summary*.csv
+*_density.csv
+*_density.png
+*_annotated.png
+private-data/
